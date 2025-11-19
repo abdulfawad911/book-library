@@ -7,7 +7,7 @@ A React app showcasing a collection of books using reusable components, built wi
 
 ## Links
 **GitHub Repository:** `https://github.com/sayyadishads96-hub/Book-Library`
-**Live Website:** https://book-library-kenz.netlify.app
+**Live Website:** https://book-ishad.netlify.app/
 
 ## Run Locally
 1. Clone the repository  
