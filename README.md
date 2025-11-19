@@ -6,7 +6,7 @@ A React app showcasing a collection of books using reusable components, built wi
 **BookCard**: Displays individual book information with props.
 
 ## Links
-**GitHub Repository:** `https://github.com/Kenz-Github/book-library.git`
+**GitHub Repository:** `https://github.com/sayyadishads96-hub/Book-Library`
 **Live Website:** https://book-library-kenz.netlify.app
 
 ## Run Locally
