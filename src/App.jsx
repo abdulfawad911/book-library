@@ -86,8 +86,8 @@ function App() {
 
       {/* Footer */}
       <footer>
-        <p>© 2025 Sayyad ishad</p>
-        <p>Email: Sayyad@example.com</p>
+        <p>© 2025 Abdul Fawad</p>
+        <p>Email: Fawad@example.com</p>
       </footer>
     </div>
   );
